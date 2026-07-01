@@ -1,0 +1,125 @@
+[project]
+name = "plot-screenplay-structure-analyzer"
+version = "1.0.0"
+description = "Narrative analysis skill that evaluates stories, screenplays, and novels against proven structural frameworks"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "Plot/Screenplay Structure Analyzer Contributors", email = "contributors@yourorg.example.com"}
+]
+keywords = [
+    "screenwriting",
+    "narrative-analysis",
+    "story-structure",
+    "character-arc",
+    "save-the-cat",
+    "heroes-journey",
+    "claude-code",
+    "skill"
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing :: Linguistic",
+    "Topic :: Artistic Software",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+    "black>=23.7.0",
+    "pylint>=2.17.0",
+    "mypy>=1.5.0",
+]
+crawler = [
+    "crawl4ai>=0.2.0",
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+]
+all = [
+    "plot-screenplay-structure-analyzer[dev,crawler]",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourorg/plot-screenplay-structure-analyzer"
+Documentation = "https://github.com/yourorg/plot-screenplay-structure-analyzer#readme"
+Repository = "https://github.com/yourorg/plot-screenplay-structure-analyzer"
+Issues = "https://github.com/yourorg/plot-screenplay-structure-analyzer/issues"
+Discussions = "https://github.com/yourorg/plot-screenplay-structure-analyzer/discussions"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.black]
+line-length = 88
+target-version = ["py311", "py312"]
+include = '\.pyi?$'
+exclude = '''
+/(
+    \.git
+    | \.hg
+    | \.mypy_cache
+    | \.tox
+    | \.venv
+    | _build
+    | buck-out
+    | build
+    | dist
+    | __pycache__
+)/
+'''
+
+[tool.pylint.messages_control]
+disable = [
+    "C0103",  # Invalid name (doesn't match our naming conventions)
+    "C0111",  # Missing docstring (we have them where needed)
+    "W0511",  # TODO comments
+]
+
+[tool.pylint.format]
+max-line-length = 100
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
+disallow_incomplete_defs = false
+check_untyped_defs = true
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_test.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short --strict-markers"
+
+[tool.coverage.run]
+source = ["."]
+omit = [
+    "*/tests/*",
+    "*/venv/*",
+    "*/.venv/*",
+    "*/__pycache__/*",
+]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "raise AssertionError",
+    "raise NotImplementedError",
+    "if __name__ == .__main__.:",
+    "if TYPE_CHECKING:",
+]

@@ -1,0 +1,20 @@
+# Plot/Screenplay Structure Analyzer - Python Dependencies
+
+# Core dependencies
+python-dateutil>=2.8.2
+
+# Optional dependencies for knowledge updater
+# Uncomment to install full functionality:
+# crawl4ai>=0.2.0
+# requests>=2.31.0
+# beautifulsoup4>=4.12.0
+
+# Development dependencies (optional)
+# Uncomment for development:
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+# black>=23.7.0
+# pylint>=2.17.0
+# mypy>=1.5.0
+
+# Minimum Python version: 3.11+

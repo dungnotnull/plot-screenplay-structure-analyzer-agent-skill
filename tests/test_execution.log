@@ -1,0 +1,146 @@
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | main:902 | Test executor v1.0.0 for plot-screenplay-structure-analyzer
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | main:903 | Test scenarios loaded: 5
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | run_all:628 | ============================================================
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | run_all:629 | Starting Test Suite Execution
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | run_all:630 | Total scenarios: 5
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | run_all:631 | ============================================================
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 1: Full assessment
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 1 completed: PASSED (3ms)
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 2: Targeted concern
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 2 completed: PASSED (1ms)
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 3: Benchmark / improvement loop
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 3 completed: PASSED (1ms)
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 4: Incomplete input (edge case)
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 4 completed: PASSED (2ms)
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 5: Offline / sources unavailable (graceful degradation)
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 5 completed: PASSED (2ms)
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:659 | ============================================================
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:660 | Test Suite Execution Complete
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:661 | Total: 5
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:662 | Passed: 5
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:663 | Failed: 0
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:664 | Skipped: 0
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:665 | Errors: 0
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:666 | Pass Rate: 100.0%
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:667 | Duration: 12ms
+2026-07-01 11:38:47 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:668 | ============================================================
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | main:902 | Test executor v1.0.0 for plot-screenplay-structure-analyzer
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | main:903 | Test scenarios loaded: 5
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | run_all:628 | ============================================================
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | run_all:629 | Starting Test Suite Execution
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | run_all:630 | Total scenarios: 5
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | run_all:631 | ============================================================
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 1: Full assessment
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 1 completed: PASSED (2ms)
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 2: Targeted concern
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 2 completed: PASSED (3ms)
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 3: Benchmark / improvement loop
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 3 completed: PASSED (2ms)
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 4: Incomplete input (edge case)
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 4 completed: PASSED (1ms)
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 5: Offline / sources unavailable (graceful degradation)
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 5 completed: PASSED (1ms)
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:659 | ============================================================
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:660 | Test Suite Execution Complete
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:661 | Total: 5
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:662 | Passed: 5
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:663 | Failed: 0
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:664 | Skipped: 0
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:665 | Errors: 0
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:666 | Pass Rate: 100.0%
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:667 | Duration: 13ms
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:668 | ============================================================
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | save_all_reports:830 | Markdown report saved to D:\skills\plot-screenplay-structure-analyzer\tests\results\test_report_20260701_113904.md
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | generate_json_report:816 | JSON report saved to D:\skills\plot-screenplay-structure-analyzer\tests\results\test_report_20260701_113904.json
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | save_all_reports:841 | Text report saved to D:\skills\plot-screenplay-structure-analyzer\tests\results\test_report_20260701_113904.txt
+2026-07-01 11:39:04 | INFO     | plot-screenplay-structure-analyzer_test | main:938 | Exiting with code: 0 (Passed: 5, Failed: 0, Errors: 0)
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | main:902 | Test executor v1.0.0 for plot-screenplay-structure-analyzer
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | main:903 | Test scenarios loaded: 5
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | run_all:628 | ============================================================
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | run_all:629 | Starting Test Suite Execution
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | run_all:630 | Total scenarios: 5
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | run_all:631 | ============================================================
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 1: Full assessment
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 1 completed: PASSED (1ms)
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 2: Targeted concern
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 2 completed: PASSED (3ms)
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 3: Benchmark / improvement loop
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 3 completed: PASSED (2ms)
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 4: Incomplete input (edge case)
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 4 completed: PASSED (1ms)
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 5: Offline / sources unavailable (graceful degradation)
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 5 completed: PASSED (2ms)
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:659 | ============================================================
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:660 | Test Suite Execution Complete
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:661 | Total: 5
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:662 | Passed: 5
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:663 | Failed: 0
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:664 | Skipped: 0
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:665 | Errors: 0
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:666 | Pass Rate: 100.0%
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:667 | Duration: 11ms
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:668 | ============================================================
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | save_all_reports:830 | Markdown report saved to D:\skills\plot-screenplay-structure-analyzer\tests\results\test_report_20260701_114314.md
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | generate_json_report:816 | JSON report saved to D:\skills\plot-screenplay-structure-analyzer\tests\results\test_report_20260701_114314.json
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | save_all_reports:841 | Text report saved to D:\skills\plot-screenplay-structure-analyzer\tests\results\test_report_20260701_114314.txt
+2026-07-01 11:43:14 | INFO     | plot-screenplay-structure-analyzer_test | main:938 | Exiting with code: 0 (Passed: 5, Failed: 0, Errors: 0)
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | main:902 | Test executor v1.0.0 for plot-screenplay-structure-analyzer
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | main:903 | Test scenarios loaded: 5
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | run_all:628 | ============================================================
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | run_all:629 | Starting Test Suite Execution
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | run_all:630 | Total scenarios: 5
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | run_all:631 | ============================================================
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 1: Full assessment
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 1 completed: PASSED (2ms)
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 2: Targeted concern
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 2 completed: PASSED (3ms)
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 3: Benchmark / improvement loop
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 3 completed: PASSED (2ms)
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 4: Incomplete input (edge case)
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 4 completed: PASSED (2ms)
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 5: Offline / sources unavailable (graceful degradation)
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 5 completed: PASSED (2ms)
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:659 | ============================================================
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:660 | Test Suite Execution Complete
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:661 | Total: 5
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:662 | Passed: 5
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:663 | Failed: 0
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:664 | Skipped: 0
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:665 | Errors: 0
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:666 | Pass Rate: 100.0%
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:667 | Duration: 12ms
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:668 | ============================================================
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | save_all_reports:830 | Markdown report saved to D:\skills\plot-screenplay-structure-analyzer\tests\results\test_report_20260701_114403.md
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | generate_json_report:816 | JSON report saved to D:\skills\plot-screenplay-structure-analyzer\tests\results\test_report_20260701_114403.json
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | save_all_reports:841 | Text report saved to D:\skills\plot-screenplay-structure-analyzer\tests\results\test_report_20260701_114403.txt
+2026-07-01 11:44:03 | INFO     | plot-screenplay-structure-analyzer_test | main:938 | Exiting with code: 0 (Passed: 5, Failed: 0, Errors: 0)
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | main:902 | Test executor v1.0.0 for plot-screenplay-structure-analyzer
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | main:903 | Test scenarios loaded: 5
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | run_all:628 | ============================================================
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | run_all:629 | Starting Test Suite Execution
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | run_all:630 | Total scenarios: 5
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | run_all:631 | ============================================================
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 1: Full assessment
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 1 completed: PASSED (3ms)
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 2: Targeted concern
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 2 completed: PASSED (4ms)
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 3: Benchmark / improvement loop
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 3 completed: PASSED (2ms)
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 4: Incomplete input (edge case)
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 4 completed: PASSED (2ms)
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:509 | Executing Scenario 5: Offline / sources unavailable (graceful degradation)
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | execute_scenario:615 | Scenario 5 completed: PASSED (2ms)
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:659 | ============================================================
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:660 | Test Suite Execution Complete
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:661 | Total: 5
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:662 | Passed: 5
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:663 | Failed: 0
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:664 | Skipped: 0
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:665 | Errors: 0
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:666 | Pass Rate: 100.0%
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:667 | Duration: 15ms
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | _log_summary:668 | ============================================================
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | save_all_reports:830 | Markdown report saved to D:\skills\plot-screenplay-structure-analyzer\tests\results\test_report_20260701_114448.md
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | generate_json_report:816 | JSON report saved to D:\skills\plot-screenplay-structure-analyzer\tests\results\test_report_20260701_114448.json
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | save_all_reports:841 | Text report saved to D:\skills\plot-screenplay-structure-analyzer\tests\results\test_report_20260701_114448.txt
+2026-07-01 11:44:48 | INFO     | plot-screenplay-structure-analyzer_test | main:938 | Exiting with code: 0 (Passed: 5, Failed: 0, Errors: 0)

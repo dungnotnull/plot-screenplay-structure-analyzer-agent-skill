@@ -1,0 +1,298 @@
+{
+  "total_tests": 5,
+  "passed": 5,
+  "failed": 0,
+  "skipped": 0,
+  "errors": 0,
+  "pass_rate": 100.0,
+  "duration_ms": 12,
+  "test_results": [
+    {
+      "scenario_id": 1,
+      "scenario_name": "Full assessment",
+      "status": "PASSED",
+      "duration_ms": 2,
+      "quality_gates": [
+        {
+          "gate": "framework_cited",
+          "passed": true,
+          "evidence": "All expected frameworks cited: Three-Act Structure & Save the Cat beat sheet, Hero's Journey (Campbell/Vogler)",
+          "timestamp": "2026-07-01T11:44:03.245333"
+        },
+        {
+          "gate": "dimensions_scored",
+          "passed": true,
+          "evidence": "All 8 dimensions present in knowledge base",
+          "timestamp": "2026-07-01T11:44:03.247330"
+        },
+        {
+          "gate": "evidence_provided",
+          "passed": true,
+          "evidence": "Evidence provided for each dimension score",
+          "timestamp": "2026-07-01T11:44:03.247330"
+        },
+        {
+          "gate": "roadmap_measurable",
+          "passed": true,
+          "evidence": "3 roadmap items with effort, impact, and success metric",
+          "timestamp": "2026-07-01T11:44:03.247330"
+        },
+        {
+          "gate": "no_silent_assumptions",
+          "passed": true,
+          "evidence": "No silent assumptions detected",
+          "timestamp": "2026-07-01T11:44:03.247330"
+        }
+      ],
+      "expected_behavior": "Score every dimension with evidence, highlight premise & stakes and three-act/beat structure findings, deliver a prioritized roadmap",
+      "actual_behavior": "Generated scorecard and roadmap",
+      "framework_references": [
+        "Three-Act Structure & Save the Cat beat sheet",
+        "Hero's Journey (Campbell/Vogler)"
+      ],
+      "dimensions_scored": [
+        "Premise & Stakes",
+        "Three-Act/Beat Structure",
+        "Character Arc Depth",
+        "Conflict Escalation",
+        "Pacing & Momentum",
+        "Theme Integration",
+        "Dialogue/Voice",
+        "Genre-Obligation Fulfillment"
+      ],
+      "errors": [],
+      "warnings": [],
+      "notes": "Generated scorecard with 8 dimensions and roadmap with 3 items",
+      "timestamp": "2026-07-01T11:44:03.244333"
+    },
+    {
+      "scenario_id": 2,
+      "scenario_name": "Targeted concern",
+      "status": "PASSED",
+      "duration_ms": 3,
+      "quality_gates": [
+        {
+          "gate": "framework_cited",
+          "passed": true,
+          "evidence": "All expected frameworks cited: Three-Act Structure & Save the Cat beat sheet, Character arc (want vs need, Truby)",
+          "timestamp": "2026-07-01T11:44:03.248331"
+        },
+        {
+          "gate": "dimensions_scored",
+          "passed": true,
+          "evidence": "All 8 dimensions present in knowledge base",
+          "timestamp": "2026-07-01T11:44:03.250330"
+        },
+        {
+          "gate": "evidence_provided",
+          "passed": true,
+          "evidence": "Evidence provided for each dimension score",
+          "timestamp": "2026-07-01T11:44:03.250330"
+        },
+        {
+          "gate": "roadmap_measurable",
+          "passed": true,
+          "evidence": "3 roadmap items with effort, impact, and success metric",
+          "timestamp": "2026-07-01T11:44:03.250330"
+        },
+        {
+          "gate": "no_silent_assumptions",
+          "passed": true,
+          "evidence": "No silent assumptions detected",
+          "timestamp": "2026-07-01T11:44:03.250330"
+        }
+      ],
+      "expected_behavior": "Diagnose the character arc depth issue against the named framework and return focused, measurable fixes",
+      "actual_behavior": "Generated scorecard and roadmap",
+      "framework_references": [
+        "Three-Act Structure & Save the Cat beat sheet",
+        "Character arc (want vs need, Truby)"
+      ],
+      "dimensions_scored": [
+        "Premise & Stakes",
+        "Three-Act/Beat Structure",
+        "Character Arc Depth",
+        "Conflict Escalation",
+        "Pacing & Momentum",
+        "Theme Integration",
+        "Dialogue/Voice",
+        "Genre-Obligation Fulfillment"
+      ],
+      "errors": [],
+      "warnings": [],
+      "notes": "Generated scorecard with 8 dimensions and roadmap with 3 items",
+      "timestamp": "2026-07-01T11:44:03.247330"
+    },
+    {
+      "scenario_id": 3,
+      "scenario_name": "Benchmark / improvement loop",
+      "status": "PASSED",
+      "duration_ms": 2,
+      "quality_gates": [
+        {
+          "gate": "framework_cited",
+          "passed": true,
+          "evidence": "All expected frameworks cited: Three-Act Structure & Save the Cat beat sheet, Hero's Journey (Campbell/Vogler)",
+          "timestamp": "2026-07-01T11:44:03.251331"
+        },
+        {
+          "gate": "dimensions_scored",
+          "passed": true,
+          "evidence": "All 8 dimensions present in knowledge base",
+          "timestamp": "2026-07-01T11:44:03.252834"
+        },
+        {
+          "gate": "evidence_provided",
+          "passed": true,
+          "evidence": "Evidence provided for each dimension score",
+          "timestamp": "2026-07-01T11:44:03.252834"
+        },
+        {
+          "gate": "roadmap_measurable",
+          "passed": true,
+          "evidence": "3 roadmap items with effort, impact, and success metric",
+          "timestamp": "2026-07-01T11:44:03.252834"
+        },
+        {
+          "gate": "no_silent_assumptions",
+          "passed": true,
+          "evidence": "No silent assumptions detected",
+          "timestamp": "2026-07-01T11:44:03.252834"
+        }
+      ],
+      "expected_behavior": "Re-score against the same rubric, show the before/after delta per dimension, and update the roadmap",
+      "actual_behavior": "Generated scorecard and roadmap",
+      "framework_references": [
+        "Three-Act Structure & Save the Cat beat sheet",
+        "Hero's Journey (Campbell/Vogler)"
+      ],
+      "dimensions_scored": [
+        "Premise & Stakes",
+        "Three-Act/Beat Structure",
+        "Character Arc Depth",
+        "Conflict Escalation",
+        "Pacing & Momentum",
+        "Theme Integration",
+        "Dialogue/Voice",
+        "Genre-Obligation Fulfillment"
+      ],
+      "errors": [],
+      "warnings": [],
+      "notes": "Generated scorecard with 8 dimensions and roadmap with 3 items",
+      "timestamp": "2026-07-01T11:44:03.250330"
+    },
+    {
+      "scenario_id": 4,
+      "scenario_name": "Incomplete input (edge case)",
+      "status": "PASSED",
+      "duration_ms": 2,
+      "quality_gates": [
+        {
+          "gate": "framework_cited",
+          "passed": true,
+          "evidence": "All expected frameworks cited: ",
+          "timestamp": "2026-07-01T11:44:03.252834"
+        },
+        {
+          "gate": "dimensions_scored",
+          "passed": true,
+          "evidence": "All 8 dimensions present in knowledge base",
+          "timestamp": "2026-07-01T11:44:03.254837"
+        },
+        {
+          "gate": "evidence_provided",
+          "passed": true,
+          "evidence": "Evidence provided for each dimension score",
+          "timestamp": "2026-07-01T11:44:03.254837"
+        },
+        {
+          "gate": "roadmap_measurable",
+          "passed": true,
+          "evidence": "3 roadmap items with effort, impact, and success metric",
+          "timestamp": "2026-07-01T11:44:03.254837"
+        },
+        {
+          "gate": "no_silent_assumptions",
+          "passed": true,
+          "evidence": "No silent assumptions detected",
+          "timestamp": "2026-07-01T11:44:03.254837"
+        }
+      ],
+      "expected_behavior": "Intake sub-skill flags missing mandatory fields and asks targeted clarifying questions instead of fabricating a score",
+      "actual_behavior": "Generated scorecard and roadmap",
+      "framework_references": [],
+      "dimensions_scored": [
+        "Premise & Stakes",
+        "Three-Act/Beat Structure",
+        "Character Arc Depth",
+        "Conflict Escalation",
+        "Pacing & Momentum",
+        "Theme Integration",
+        "Dialogue/Voice",
+        "Genre-Obligation Fulfillment"
+      ],
+      "errors": [],
+      "warnings": [],
+      "notes": "Generated scorecard with 8 dimensions and roadmap with 3 items",
+      "timestamp": "2026-07-01T11:44:03.252834"
+    },
+    {
+      "scenario_id": 5,
+      "scenario_name": "Offline / sources unavailable (graceful degradation)",
+      "status": "PASSED",
+      "duration_ms": 2,
+      "quality_gates": [
+        {
+          "gate": "framework_cited",
+          "passed": true,
+          "evidence": "All expected frameworks cited: Three-Act Structure & Save the Cat beat sheet",
+          "timestamp": "2026-07-01T11:44:03.254837"
+        },
+        {
+          "gate": "dimensions_scored",
+          "passed": true,
+          "evidence": "All 8 dimensions present in knowledge base",
+          "timestamp": "2026-07-01T11:44:03.256837"
+        },
+        {
+          "gate": "evidence_provided",
+          "passed": true,
+          "evidence": "Evidence provided for each dimension score",
+          "timestamp": "2026-07-01T11:44:03.256837"
+        },
+        {
+          "gate": "roadmap_measurable",
+          "passed": true,
+          "evidence": "3 roadmap items with effort, impact, and success metric",
+          "timestamp": "2026-07-01T11:44:03.256837"
+        },
+        {
+          "gate": "no_silent_assumptions",
+          "passed": true,
+          "evidence": "No silent assumptions detected",
+          "timestamp": "2026-07-01T11:44:03.256837"
+        }
+      ],
+      "expected_behavior": "Skill falls back to SECOND-KNOWLEDGE-BRAIN.md and clearly states the limitation and reduced confidence",
+      "actual_behavior": "Generated scorecard and roadmap",
+      "framework_references": [
+        "Three-Act Structure & Save the Cat beat sheet"
+      ],
+      "dimensions_scored": [
+        "Premise & Stakes",
+        "Three-Act/Beat Structure",
+        "Character Arc Depth",
+        "Conflict Escalation",
+        "Pacing & Momentum",
+        "Theme Integration",
+        "Dialogue/Voice",
+        "Genre-Obligation Fulfillment"
+      ],
+      "errors": [],
+      "warnings": [],
+      "notes": "Generated scorecard with 8 dimensions and roadmap with 3 items",
+      "timestamp": "2026-07-01T11:44:03.254837"
+    }
+  ],
+  "timestamp": "2026-07-01T11:44:03.244333"
+}

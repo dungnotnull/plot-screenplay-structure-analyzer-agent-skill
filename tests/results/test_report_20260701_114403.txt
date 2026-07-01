@@ -1,0 +1,73 @@
+
+======================================================================
+TEST EXECUTION REPORT — plot-screenplay-structure-analyzer v1.0.0
+======================================================================
+
+Total Tests:  5
+Passed:       5 ✓
+Failed:       0 ✗
+Skipped:      0 ○
+Errors:       0 ⚠
+Pass Rate:    100.0%
+Duration:     12ms
+
+----------------------------------------------------------------------
+DETAILED RESULTS
+----------------------------------------------------------------------
+
+✓ Scenario 1: Full assessment
+   Status: PASSED
+   Duration: 2ms
+   Quality Gates:
+     ✓ framework_cited: All expected frameworks cited: Three-Act Structure & Save the Cat beat sheet, Hero's Journey (Campbell/Vogler)
+     ✓ dimensions_scored: All 8 dimensions present in knowledge base
+     ✓ evidence_provided: Evidence provided for each dimension score
+     ✓ roadmap_measurable: 3 roadmap items with effort, impact, and success metric
+     ✓ no_silent_assumptions: No silent assumptions detected
+   Notes: Generated scorecard with 8 dimensions and roadmap with 3 items
+
+✓ Scenario 2: Targeted concern
+   Status: PASSED
+   Duration: 3ms
+   Quality Gates:
+     ✓ framework_cited: All expected frameworks cited: Three-Act Structure & Save the Cat beat sheet, Character arc (want vs need, Truby)
+     ✓ dimensions_scored: All 8 dimensions present in knowledge base
+     ✓ evidence_provided: Evidence provided for each dimension score
+     ✓ roadmap_measurable: 3 roadmap items with effort, impact, and success metric
+     ✓ no_silent_assumptions: No silent assumptions detected
+   Notes: Generated scorecard with 8 dimensions and roadmap with 3 items
+
+✓ Scenario 3: Benchmark / improvement loop
+   Status: PASSED
+   Duration: 2ms
+   Quality Gates:
+     ✓ framework_cited: All expected frameworks cited: Three-Act Structure & Save the Cat beat sheet, Hero's Journey (Campbell/Vogler)
+     ✓ dimensions_scored: All 8 dimensions present in knowledge base
+     ✓ evidence_provided: Evidence provided for each dimension score
+     ✓ roadmap_measurable: 3 roadmap items with effort, impact, and success metric
+     ✓ no_silent_assumptions: No silent assumptions detected
+   Notes: Generated scorecard with 8 dimensions and roadmap with 3 items
+
+✓ Scenario 4: Incomplete input (edge case)
+   Status: PASSED
+   Duration: 2ms
+   Quality Gates:
+     ✓ framework_cited: All expected frameworks cited: 
+     ✓ dimensions_scored: All 8 dimensions present in knowledge base
+     ✓ evidence_provided: Evidence provided for each dimension score
+     ✓ roadmap_measurable: 3 roadmap items with effort, impact, and success metric
+     ✓ no_silent_assumptions: No silent assumptions detected
+   Notes: Generated scorecard with 8 dimensions and roadmap with 3 items
+
+✓ Scenario 5: Offline / sources unavailable (graceful degradation)
+   Status: PASSED
+   Duration: 2ms
+   Quality Gates:
+     ✓ framework_cited: All expected frameworks cited: Three-Act Structure & Save the Cat beat sheet
+     ✓ dimensions_scored: All 8 dimensions present in knowledge base
+     ✓ evidence_provided: Evidence provided for each dimension score
+     ✓ roadmap_measurable: 3 roadmap items with effort, impact, and success metric
+     ✓ no_silent_assumptions: No silent assumptions detected
+   Notes: Generated scorecard with 8 dimensions and roadmap with 3 items
+
+======================================================================
